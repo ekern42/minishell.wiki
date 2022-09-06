@@ -11,6 +11,6 @@
 
 ## Format :
 * "Name contributor" "date and hour" "name commit or subjet" :
-* "explanations/descriptions"
+* "explanations/descriptions or ask the other contributor to do something"
 * "Possibly any questions/thought"
 * Voir un exemple ci-dessus
