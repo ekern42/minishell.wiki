@@ -3,11 +3,11 @@
 * J'ai ajouté les flags usuels de compilation dans le Makefile : ainsi, j'ai mis plein de (void)qqch dans tes fonctions. Il te suffira de les supprimer lorsque tu les utiliseras.
 
 
-## The goal and rules :
+### The goal and rules :
 * add comments based on commits and more general explanations
 * The latest comments are at the top of the page
 
-## The format :
+### The format :
 * <Name contributor> <date and hour> <name commit or subjet> :
 <explanations/descriptions> 
 * Voir un exemple ci-dessus
