@@ -1,3 +1,4 @@
-## Rules to push on Master branch :
+# Rules to push on Master branch :
 * Everthing went under Norminette
 * The flags -Wall -Warrior -Wextra is activated 
+* All features are working
