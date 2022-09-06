@@ -1,7 +1,8 @@
 #### Angelo, 06.09 at 09:58, normiette + CFLAG | fc_echo not ok yet, weird things :
 * J'ai norminetté l'ensemble du projet, à l'exception des commentaires dans les fichiers. Je pense qu'il serait préférable de mettre des commentaires au-dessus des fonctions. Pour la norminette bien-sûr, mais également parce qu'il pourrait s'avérer pertinent de laisser des commentaires dans le rendu final lorsque nous estimons cela pertinent.
 * J'ai ajouté les flags usuels de compilation dans le Makefile : ainsi, j'ai mis plein de (void)qqch dans tes fonctions. Il te suffira de les supprimer lorsque tu les utiliseras.
-* **QUESTIONS :**
+
+**QUESTIONS :**
 - Le compilateur ou gcc fait un truc bizarre lorsque je mets des variables static dans le .h
 
 ## The goal and rules :
