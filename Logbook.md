@@ -3,7 +3,7 @@
 * J'ai ajouté les flags usuels de compilation dans le Makefile : ainsi, j'ai mis plein de (void)qqch dans tes fonctions. Il te suffira de les supprimer lorsque tu les utiliseras.
 
 **QUESTIONS :**
-- Le compilateur ou gcc fait un truc bizarre lorsque je mets des variables static dans le .h
+- Le compilateur ou gcc fait un truc bizarre lorsque je mets des variables static dans le .h. Je propose quand même dans un premier temps de les garder en commentaires dans le .h comme je l'ai fait pour plus de clarté pour moi
 
 ## The goal and rules :
 * add comments based on commits and more general explanations
