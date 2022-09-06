@@ -1,3 +1,9 @@
+#### Angelo, 06.09 at 12:44, pls commits, notamment fc_echo OK :
+* J'ai norminetté qq trucs sur tes nouvelles fonctions de la libft
+* fonction fc_echo terminée !
+* J'ai rajouté au flag -g3 -fsanitize=address, histoire d'avoir plus de précisions. Pour l'instant, aucun problème sauf quand on quitte le programme.
+* J'ai ajouté une fonction ds utils parce que celle que tu avais mise avait des comportements étranges
+
 #### Angelo, 06.09 at 09:58, normiette + CFLAG | fc_echo not ok yet, weird things :
 * J'ai norminetté l'ensemble du projet, à l'exception des commentaires dans les fichiers. Je pense qu'il serait préférable de mettre des commentaires au-dessus des fonctions. Pour la norminette bien-sûr, mais également parce qu'il pourrait s'avérer pertinent de laisser des commentaires dans le rendu final lorsque nous estimons cela pertinent.
 * J'ai ajouté les flags usuels de compilation dans le Makefile : ainsi, j'ai mis plein de (void)qqch dans tes fonctions. Il te suffira de les supprimer lorsque tu les utiliseras.
