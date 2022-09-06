@@ -5,7 +5,7 @@
 **QUESTIONS :**
 - Le compilateur ou gcc fait un truc bizarre lorsque je mets des variables static dans le .h. Je propose quand même dans un premier temps de les garder en commentaires dans le .h comme je l'ai fait pour plus de clarté pour moi
 
-## The goal and rules :
+## Goal and rules :
 * add comments based on commits and more general explanations
 * The latest comments are at the top of the page
 
