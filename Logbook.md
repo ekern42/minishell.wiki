@@ -1,3 +1,7 @@
+#### Angelo, 07.09 at 14:05, fc_pwd OK | add all flags :
+* J'ai commenté un de tes trucs ds split je crois parce que ça foutait la merde avec les flags
+* Pour l'instant je reste uniquement sur ma branche
+
 #### Angelo, 06.09 at 12:44, pls commits, notamment fc_echo OK :
 * J'ai norminetté qq trucs sur tes nouvelles fonctions de la libft
 * fonction fc_echo terminée !
