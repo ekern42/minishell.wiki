@@ -1,3 +1,6 @@
+#### Angelo, 07.09 at 14:20, fc_env OK :
+* Je précise que l'ensemble du projet est à nouveau norminetté ; il reste juste qq trucs qui sont uniquement des commentaires ds les fonctions
+
 #### Angelo, 07.09 at 14:05, fc_pwd OK | add all flags :
 * J'ai commenté un de tes trucs ds split je crois parce que ça foutait la merde avec les flags
 * Pour l'instant je reste uniquement sur ma branche
