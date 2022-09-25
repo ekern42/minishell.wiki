@@ -1,3 +1,8 @@
+#### Emmanuel, 25.09, parsing pratiquement fini :
+* les split de command_line se font bien, les quotes sont bien gérées et c'était clairement pas facile à faire. 
+* la suppression des quotes après split fonctionne aussi.
+* Dernière étape manquante : intégré chaque split dans un triple tableau, sans passer par l'étape double tableau. (Trop fatigué pour le faire aujourd'hui). Finissable demain, si pas de problème. 
+
 #### Emmanuel, 21.09, fc_lexer pratiquement fini :
 * Hier soir, la première partie du lexer était opérationnel. Le programme arrivait à identifier et à compter les pipes et les différentes redirections.
 * Aujourd'hui, le lexer est capable d'identifier et de compter les singles et doubles quotes, tout est stocké dans une liste chainée pour être utilisé lors du parsing.
