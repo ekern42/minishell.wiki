@@ -1,3 +1,8 @@
+#### Emmanuel, 27.09, parsing_v0.3 :
+* Le parsing avance bien, évidement il y a eu des problèmes assez difficile à résoudre mais aujourd'hui ces erreurs sont corrigées.
+* Les problèmes étaient relié aux placements des pipes car ils peuvent être collés aux mots avant et après le pipe, c'était assez pénible à gérer.
+* Finalement il faudra faire l'étape des double tableau avant le triple et j'attaque ça demain.
+Donc à nouveau, si aucun autre problèmes est détectés, le parsing sera très probablement fini demain.
 #### Emmanuel, 25.09, parsing pratiquement fini :
 * les split de command_line se font bien, les quotes sont bien gérées et c'était clairement pas facile à faire. 
 * la suppression des quotes après split fonctionne aussi.
