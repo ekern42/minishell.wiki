@@ -1,3 +1,12 @@
+#### Emmanuel, 27.09, parsing_v0.4 fonctionnel :
+* Le parsing fonctionne ! Tout rentre bien dans cmds.
+* Étapes faites :
+La gestion des quotes fonctionne parfaitement s'il y a un espace ou tout autre meta-charactère, le parsing le gère et le met dans la même string. Les quotes sont après supprimées comme dans bash et les quotes seul sont aussi acceptée, mais le parsing les supprime juste.
+Les pipes fonctionne aussi, dès que le parsing en voit une, il place le reste ou jusqu'à le prochaine pipe dans un autre double tableau, il fallait géré différent possibilité du genre : "ls -la | wc -la", "ls -la| wc -la", "ls -la |wc -la", "ls -la|wc -la" tout ça fonctionne.
+* Étape à faire :
+La gestion des $ dans les double quotes.
+Les différentes possibilités des redirections du genre : "sort< list.txt", "sort <list.txt", "sort<list.txt". Non fonctionnel. 
+Par contre "sort < list.txt", est fonctionnel.
 #### Emmanuel, 27.09, parsing_v0.3 :
 * Le parsing avance bien, évidement il y a eu des problèmes assez difficile à résoudre mais aujourd'hui ces erreurs sont corrigées.
 * Les problèmes étaient relié aux placements des pipes car ils peuvent être collés aux mots avant et après le pipe, c'était assez pénible à gérer.
